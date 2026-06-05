@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<meta name='description' content='Professional Web Development and Coding Lessons'>
+<title>Lessons</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0b1120;color:#fff;line-height:1.6}
+header{position:fixed;top:0;width:100%;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);z-index:1000}
+nav{display:flex;justify-content:space-between;padding:15px 5%}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{text-decoration:none;color:#fff}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('assets/hero.jpg') center/cover;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h1{font-size:4rem}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;margin:10px}
+.section{padding:100px 8%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#111827;padding:25px;border-radius:15px;transition:.4s}
+.card:hover{transform:translateY(-10px)}
+footer{background:#020617;padding:40px;text-align:center}
+.typing{border-right:3px solid white;white-space:nowrap;overflow:hidden;animation:t 5s steps(35) infinite}
+@keyframes t{from{width:0}to{width:100%}}
+.faq details{background:#111827;margin:10px 0;padding:15px;border-radius:10px}
+.testimonial{background:#111827;padding:20px;border-radius:12px}
+</style>
+</head><body>
+<header><nav><h2>CodeBreaker</h2>
+<ul>
+<li><a href='index.html'>Home</a></li>
+<li><a href='services.html'>Services</a></li>
+<li><a href='lessons.html'>Lessons</a></li>
+<li><a href='contact.html'>Contact</a></li>
+</ul></nav></header>
+
+<section class='section'>
+<h1>Programming Lessons</h1>
+<div class='grid'>
+<div class='card'>HTML & CSS</div>
+<div class='card'>JavaScript</div>
+<div class='card'>React Basics</div>
+<div class='card'>PHP & MySQL</div>
+<div class='card'>Python</div>
+<div class='card'>Java</div>
+</div>
+</section>
+<section class='section'>
+<div class='card'><h2>🎁 First Lesson Free</h2></div>
+</section>
+<section class='section faq'>
+<h2>FAQ</h2>
+<details><summary>Do I need experience?</summary><p>No. Beginners are welcome.</p></details>
+<details><summary>Are classes online?</summary><p>Online and in-person available.</p></details>
+</section>
+<footer>Learn Programming Professionally</footer>
+
+<script>
+let i=0;
+const slides=document.querySelectorAll('.testimonial');
+setInterval(()=>{
+slides.forEach(s=>s.style.display='none');
+i=(i+1)%slides.length;
+slides[i].style.display='block';
+},3000);
+</script>
+</body></html>
